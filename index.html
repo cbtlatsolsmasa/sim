@@ -192,6 +192,35 @@
     text-align: justify;
   }
 
+  /* Realistis & High-End SVG Illustration Box */
+  .svg-illustration-box {
+    background: radial-gradient(circle at center, #ffffff 0%, #f1f5f9 100%);
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+    padding: 16px;
+    margin-bottom: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: inset 0 2px 4px rgba(255,255,255,0.8), 0 6px 16px rgba(0,0,0,0.06);
+  }
+
+  .svg-illustration-box svg {
+    max-width: 100%;
+    height: auto;
+    filter: drop-shadow(0 6px 10px rgba(0,0,0,0.12));
+    margin-bottom: 10px;
+  }
+
+  .svg-caption {
+    font-size: 13.5px;
+    color: #334155;
+    font-style: italic;
+    font-weight: 600;
+  }
+
   /* Options Styling */
   .options-list {
     display: flex;
@@ -526,7 +555,7 @@
     display: inline-block;
   }
 
-  /* Result Banner */
+  /* Result Summary Banner */
   .result-summary {
     display: none;
     background: #eff6ff;
@@ -565,7 +594,7 @@
         <path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/>
       </svg>
     </div>
-    <div class="student-name">yo gais psas terakhir gais</div>
+    <div class="student-name">YO GAIS PSAS TERAKHIR GAIS</div>
     <div class="student-class">mangat gais</div>
   </div>
 
@@ -640,7 +669,7 @@ function shuffleArray(arr) {
   return arr;
 }
 
-// 40 Soal PKWU Kelas XI Berdasarkan Kisi-Kisi Resmi ASAS Gasal 2026
+// 40 Soal PKWU Kelas XI dengan Ilustrasi Grafis Realistis (Tanpa Teks di Gambar)
 const questions = [
   {
     "no": 1,
@@ -687,7 +716,38 @@ const questions = [
   {
     "no": 4,
     "type": "PG",
-    "text": "Sebuah produk kerajinan tempat pensil berbentuk silinder memiliki tekstur serat garis-garis sejajar yang keras, beruas, dan mudah dipotong menggunakan gergaji kecil. Bahan dasar utama yang digunakan adalah...",
+    "text": "Perhatikan ilustrasi objek kerajinan di bawah ini!<br>" +
+      "<div class='svg-illustration-box'>" +
+      "<svg width='300' height='160' viewBox='0 0 300 160'>" +
+      "  <defs>" +
+      "    <linearGradient id='bambooBody' x1='0%' y1='0%' x2='100%' y2='0%'>" +
+      "      <stop offset='0%' stop-color='#8d5b4c'/>" +
+      "      <stop offset='30%' stop-color='#d4a373'/>" +
+      "      <stop offset='70%' stop-color='#fefae0'/>" +
+      "      <stop offset='100%' stop-color='#b08968'/>" +
+      "    </linearGradient>" +
+      "    <radialGradient id='deskShadow' cx='50%' cy='50%' r='50%'>" +
+      "      <stop offset='0%' stop-color='rgba(0,0,0,0.3)'/>" +
+      "      <stop offset='100%' stop-color='rgba(0,0,0,0)'/>" +
+      "    </radialGradient>" +
+      "  </defs>" +
+      "  <!-- Bayangan Meja -->" +
+      "  <ellipse cx='150' cy='140' rx='90' ry='14' fill='url(#deskShadow)'/>" +
+      "  <!-- Silinder Utama -->" +
+      "  <path d='M100 45 L100 130 C100 142 200 142 200 130 L200 45 Z' fill='url(#bambooBody)' stroke='#6b4226' stroke-width='1.5'/>" +
+      "  <!-- Lingkaran Atas / Mulut Tabung -->" +
+      "  <ellipse cx='150' cy='45' rx='50' ry='16' fill='#faedcd' stroke='#b08968' stroke-width='1.5'/>" +
+      "  <!-- Ruas-ruas Bambu Alami -->" +
+      "  <path d='M100 75 C125 82 175 82 200 75' fill='none' stroke='#583101' stroke-width='2.5' opacity='0.7'/>" +
+      "  <path d='M100 105 C125 112 175 112 200 105' fill='none' stroke='#583101' stroke-width='2.5' opacity='0.7'/>" +
+      "  <!-- Alat Tulis Estetik di Dalamnya -->" +
+      "  <line x1='130' y1='45' x2='110' y2='10' stroke='#2563eb' stroke-width='7' stroke-linecap='round'/>" +
+      "  <line x1='155' y1='45' x2='168' y2='2' stroke='#dc2626' stroke-width='6' stroke-linecap='round'/>" +
+      "  <line x1='175' y1='45' x2='200' y2='15' stroke='#16a34a' stroke-width='6' stroke-linecap='round'/>" +
+      "</svg>" +
+      "<span class='svg-caption'>Ilustrasi: Tempat pensil silinder dari potongan ruas tanaman keras berkayu dan beruas</span>" +
+      "</div>" +
+      "Bahan dasar utama yang digunakan adalah...",
     "options": [
       "Bambu",
       "Tanah liat",
@@ -883,7 +943,28 @@ const questions = [
   {
     "no": 18,
     "type": "PG",
-    "text": "Sebuah produk kerajinan tas dikemas menggunakan kertas daur ulang bertekstur alami dengan tali rami sederhana dan cap logo cap stempel tangan. Unsur estetika pada kemasan ramah lingkungan ini berfungsi untuk...",
+    "text": "Perhatikan ilustrasi kemasan produk berikut!<br>" +
+      "<div class='svg-illustration-box'>" +
+      "<svg width='280' height='150' viewBox='0 0 280 150'>" +
+      "  <defs>" +
+      "    <linearGradient id='kraftGrad' x1='0%' y1='0%' x2='100%' y2='100%'>" +
+      "      <stop offset='0%' stop-color='#e6ccb2'/>" +
+      "      <stop offset='100%' stop-color='#b08968'/>" +
+      "    </linearGradient>" +
+      "  </defs>" +
+      "  <!-- Kotak Box Kraft -->" +
+      "  <rect x='70' y='30' width='140' height='95' rx='8' fill='url(#kraftGrad)' stroke='#7f5539' stroke-width='2'/>" +
+      "  <line x1='70' y1='55' x2='210' y2='55' stroke='#7f5539' stroke-width='1.5' stroke-dasharray='4'/>" +
+      "  <!-- Tali Rami Menyilang -->" +
+      "  <rect x='132' y='30' width='16' height='95' fill='#ddb892' stroke='#9c6644' stroke-width='1'/>" +
+      "  <rect x='70' y='75' width='140' height='16' fill='#ddb892' stroke='#9c6644' stroke-width='1'/>" +
+      "  <!-- Segel Lilin / Stempel Estetik -->" +
+      "  <circle cx='140' cy='83' r='15' fill='#9c6644' stroke='#fefae0' stroke-width='2'/>" +
+      "  <circle cx='140' cy='83' r='9' fill='none' stroke='#dde5b6' stroke-width='1.5'/>" +
+      "</svg>" +
+      "<span class='svg-caption'>Ilustrasi: Kemasan kotak kraft natural bertekstur cokelat hangat dengan ikatan tali rami</span>" +
+      "</div>" +
+      "Unsur estetika pada kemasan ramah lingkungan ini berfungsi untuk...",
     "options": [
       "Meningkatkan citra ramah lingkungan dan nilai jual produk",
       "Membuat produk cepat rusak saat terkena air hujan",
@@ -939,7 +1020,29 @@ const questions = [
   {
     "no": 22,
     "type": "PG",
-    "text": "Dalam memasarkan produk kerajinan secara online, foto produk yang baik dan menunjang penjualan harus memenuhi kriteria...",
+    "text": "Perhatikan ilustrasi penataan studio foto produk berikut!<br>" +
+      "<div class='svg-illustration-box'>" +
+      "<svg width='280' height='140' viewBox='0 0 280 140'>" +
+      "  <defs>" +
+      "    <radialGradient id='softLight' cx='50%' cy='30%' r='60%'>" +
+      "      <stop offset='0%' stop-color='#ffffff'/>" +
+      "      <stop offset='100%' stop-color='#cbd5e1'/>" +
+      "    </radialGradient>" +
+      "  </defs>" +
+      "  <!-- Latar Studio Mini Kurva -->" +
+      "  <path d='M20 110 L260 110 L260 20 L20 20 Z' fill='url(#softLight)'/>" +
+      "  <path d='M20 110 Q140 110 260 110 L280 130 L0 130 Z' fill='#94a3b8'/>" +
+      "  <!-- Objek Vas Keramik Elegan di Tengah -->" +
+      "  <ellipse cx='140' cy='115' rx='30' ry='5' fill='rgba(0,0,0,0.2)'/>" +
+      "  <path d='M125 70 C120 90 120 105 125 110 L155 110 C160 105 160 90 155 70 Z' fill='#3b82f6' stroke='#1d4ed8' stroke-width='1.5'/>" +
+      "  <ellipse cx='140' cy='70' rx='15' ry='4' fill='#93c5fd'/>" +
+      "  <!-- Lampu Ringlight / Softbox di Kiri -->" +
+      "  <circle cx='70' cy='50' r='18' fill='#fef08a' stroke='#eab308' stroke-width='3' opacity='0.9'/>" +
+      "  <line x1='70' y1='68' x2='120' y2='85' stroke='#fde047' stroke-width='2' stroke-dasharray='4'/>" +
+      "</svg>" +
+      "<span class='svg-caption'>Ilustrasi: Setup pencahayaan terang dan sudut pengambilan foto produk kerajinan secara profesional</span>" +
+      "</div>" +
+      "Dalam memasarkan produk kerajinan secara online, foto produk yang baik dan menunjang penjualan harus memenuhi kriteria...",
     "options": [
       "Pencahayaan terang, fokus tajam, memperlihatkan detail produk secara jujur dari berbagai sudut",
       "Buram, bernuansa gelap gulita, dan diedit berlebihan hingga warna asli berubah total",
@@ -1051,7 +1154,23 @@ const questions = [
   {
     "no": 30,
     "type": "PGK",
-    "text": "Pemilihan teknik produksi kerajinan harus disesuaikan dengan karakter bahan dasar agar produk tidak rusak dan bentuknya sempurna. Pilih <strong>TIGA</strong> pasangan bahan dan teknik produksi yang paling sesuai!",
+    "text": "Perhatikan ilustrasi material bahan dasar kerajinan berikut!<br>" +
+      "<div class='svg-illustration-box'>" +
+      "<svg width='280' height='110' viewBox='0 0 280 110'>" +
+      "  <!-- Objek 1: Tanah Liat -->" +
+      "  <circle cx='55' cy='55' r='28' fill='#d97706' stroke='#b45309' stroke-width='2'/>" +
+      "  <ellipse cx='55' cy='45' rx='14' ry='6' fill='#fde68a' opacity='0.6'/>" +
+      "  <!-- Objek 2: Batang Bambu -->" +
+      "  <rect x='115' y='25' width='30' height='65' rx='6' fill='#16a34a' stroke='#15803d' stroke-width='2'/>" +
+      "  <line x1='115' y1='45' x2='145' y2='45' stroke='#14532d' stroke-width='2'/>" +
+      "  <line x1='115' y1='65' x2='145' y2='65' stroke='#14532d' stroke-width='2'/>" +
+      "  <!-- Objek 3: Kayu Keras -->" +
+      "  <rect x='185' y='32' width='60' height='50' rx='4' fill='#854d0e' stroke='#713f12' stroke-width='2'/>" +
+      "  <ellipse cx='215' cy='57' rx='18' ry='12' fill='none' stroke='#a16207' stroke-width='2'/>" +
+      "</svg>" +
+      "<span class='svg-caption'>Ilustrasi: Karakter visual bahan dasar (Tanah liat lentur, bambu beruas, dan balok kayu keras)</span>" +
+      "</div>" +
+      "Pilih <strong>TIGA</strong> pasangan bahan dan teknik produksi yang paling sesuai!",
     "options": [
       "Tanah liat diproduksi menggunakan teknik putar atau cetak pijit.",
       "Rotan dan bambu diproduksi menggunakan teknik anyam.",
@@ -1079,7 +1198,19 @@ const questions = [
   {
     "no": 32,
     "type": "PGK",
-    "text": "Perbandingan dua desain kemasan menunjukkan bahwa kemasan A terbuat dari plastik sekali pakai tipis tanpa identitas, sedangkan kemasan B terbuat dari karton daur ulang berlabel rapi dan pas ukuran. Pilih <strong>TIGA</strong> evaluasi yang tepat untuk kemasan B dibanding A!",
+    "text": "Perhatikan ilustrasi perbandingan kemasan produk berikut!<br>" +
+      "<div class='svg-illustration-box'>" +
+      "<svg width='300' height='120' viewBox='0 0 300 120'>" +
+      "  <!-- Kemasan A (Polos Tanpa Identitas) -->" +
+      "  <rect x='35' y='30' width='95' height='65' fill='#e2e8f0' stroke='#94a3b8' stroke-width='2' stroke-dasharray='3'/>" +
+      "  <!-- Kemasan B (Berlabel Estetik & Profesional) -->" +
+      "  <rect x='170' y='22' width='100' height='75' rx='6' fill='#dcfce7' stroke='#16a34a' stroke-width='2.5'/>" +
+      "  <circle cx='220' cy='60' r='16' fill='#16a34a' stroke='#f0fdf4' stroke-width='2'/>" +
+      "  <path d='M212 60 L218 66 L230 52' fill='none' stroke='#ffffff' stroke-width='3' stroke-linecap='round'/>" +
+      "</svg>" +
+      "<span class='svg-caption'>Ilustrasi: Komparasi visual kemasan polos standar (A) vs kemasan estetik berlabel (B)</span>" +
+      "</div>" +
+      "Pilih <strong>TIGA</strong> evaluasi yang tepat untuk kemasan B dibanding A!",
     "options": [
       "Kemasan B memberikan perlindungan fisik yang lebih baik terhadap produk di dalamnya.",
       "Kemasan B memiliki nilai estetika dan daya tarik visual yang lebih tinggi bagi pembeli.",
@@ -1113,7 +1244,23 @@ const questions = [
   {
     "no": 34,
     "type": "TF",
-    "text": "Evaluasi pernyataan berikut tentang karakteristik bahan alam dan proses finishing kerajinan. Tentukan apakah pernyataan bernilai <strong>Benar</strong> atau <strong>Salah</strong>!",
+    "text": "Perhatikan ilustrasi proses pengerjaan dan finishing kerajinan kayu berikut!<br>" +
+      "<div class='svg-illustration-box'>" +
+      "<svg width='280' height='100' viewBox='0 0 280 100'>" +
+      "  <defs>" +
+      "    <linearGradient id='woodFinish' x1='0%' y1='0%' x2='100%' y2='0%'>" +
+      "      <stop offset='0%' stop-color='#b45309'/>" +
+      "      <stop offset='50%' stop-color='#d97706'/>" +
+      "      <stop offset='100%' stop-color='#92400e'/>" +
+      "    </linearGradient>" +
+      "  </defs>" +
+      "  <rect x='40' y='25' width='200' height='45' rx='6' fill='url(#woodFinish)' stroke='#78350f' stroke-width='2'/>" +
+      "  <!-- Efek Kilau Finishing Pernis -->" +
+      "  <path d='M70 30 L110 30 L95 60 L55 60 Z' fill='#ffffff' opacity='0.3'/>" +
+      "</svg>" +
+      "<span class='svg-caption'>Ilustrasi: Proses penghalusan dan pelapisan pernis mengkilap pada permukaan kayu</span>" +
+      "</div>" +
+      "Evaluasi pernyataan tentang karakteristik bahan dan finishing tersebut. Tentukan apakah pernyataan bernilai <strong>Benar</strong> atau <strong>Salah</strong>!",
     "statements": [
       {
         "text": "Bahan alam seperti kayu memerlukan proses pengeringan yang tepat untuk mencegah perubahan bentuk setelah jadi.",
@@ -1199,7 +1346,18 @@ const questions = [
   {
     "no": 39,
     "type": "ESSAY",
-    "text": "Kegiatan produksi kerajinan kadang kala menghasilkan sisa limbah atau bahan buangan. Analisis bagaimana hubungan antara proses produksi kerajinan dengan potensi pencemaran lingkungan, sebutkan dampak positif-negatifnya, dan rumuskan solusi pengelolaan limbah yang ramah lingkungan!",
+    "text": "Perhatikan ilustrasi pengolahan sisa material produksi di bawah ini!<br>" +
+      "<div class='svg-illustration-box'>" +
+      "<svg width='280' height='110' viewBox='0 0 280 110'>" +
+      "  <!-- Simbol Daur Ulang / Zero Waste Modern -->" +
+      "  <circle cx='140' cy='55' r='40' fill='#f0fdf4' stroke='#16a34a' stroke-width='2.5'/>" +
+      "  <path d='M140 30 L155 50 L125 50 Z' fill='#16a34a'/>" +
+      "  <path d='M165 65 L145 75 L155 55 Z' fill='#16a34a'/>" +
+      "  <path d='M115 65 L135 75 L125 55 Z' fill='#16a34a'/>" +
+      "</svg>" +
+      "<span class='svg-caption'>Ilustrasi: Konsep zero waste dan pengelolaan sisa material produksi kerajinan</span>" +
+      "</div>" +
+      "Analisis bagaimana hubungan antara proses produksi kerajinan dengan potensi pencemaran lingkungan, sebutkan dampak positif-negatifnya, dan rumuskan solusi pengelolaan limbah yang ramah lingkungan!",
     "rubric": "<strong>Kunci Jawaban & Rubrik Penilaian Esai No. 39 (Skor Maksimal 100):</strong><br>1. <strong>Analisis Hubungan Produksi & Lingkungan (35%):</strong> Menjelaskan bahwa sisa potongan bahan (kayu, plastik, kain) jika dibuang sembarangan berpotensi mencemari lingkungan.<br>2. <strong>Dampak Positif & Negatif (35%):</strong> Dampak negatif berupa tumpukan sampah; dampak positif jika dikelola adalah lahirnya produk ecoprint/daur ulang bernilai ekonomis tinggi.<br>3. <strong>Solusi Pengelolaan (30%):</strong> Menjelaskan solusi daur ulang (recycle), penggunaan kembali (reuse), atau teknik zero waste dalam proses produksi."
   },
   {
